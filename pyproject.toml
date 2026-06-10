@@ -1,0 +1,22 @@
+[project]
+name = "scaffolding-tax"
+version = "0.1.0"
+description = "An eval-driven benchmark of agent over-engineering: minimal docs-aligned agent vs prompt bloat vs 'expert agent' crews."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "Zhangir Akzhan", email = "zhangir.akzhan@qcloudy.io" }]
+dependencies = ["anthropic>=0.92.0"]
+
+[project.optional-dependencies]
+charts = ["matplotlib>=3.8"]
+
+[project.scripts]
+scaffolding-tax = "scaffolding_tax.cli:main"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/scaffolding_tax"]

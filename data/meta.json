@@ -1,0 +1,25 @@
+{
+  "run_id": "opus-final",
+  "model": "claude-opus-4-8",
+  "thinking": false,
+  "tasks": [
+    "t01_revenue",
+    "t02_log_triage",
+    "t03_config_merge",
+    "t04_dedupe_contacts",
+    "t05_fix_the_bug",
+    "t06_inventory",
+    "t07_endpoints",
+    "t08_invoices",
+    "t09_validation",
+    "t10_incident"
+  ],
+  "trials": 3,
+  "rpm": 4,
+  "merged_from": [
+    "20260610-163715",
+    "20260610-164225",
+    "20260610-183808",
+    "20260610-190118"
+  ]
+}
